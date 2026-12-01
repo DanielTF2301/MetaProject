@@ -1,0 +1,53 @@
+﻿#include "pch-c.h"
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+
+
+
+extern void HapticsSample_TriggerSimpleHaptics_m893148328A019FCC0FC203A49F60002F700FA60A (void);
+extern void HapticsSample_TriggerAmplitudeEnvelopeHaptics_m2A0E0B79F1383406445D70715CEFC937423C0D0F (void);
+extern void HapticsSample_TriggerPCMHaptics_m033A37C065536B8864DB3A7CC8854EA7ADA5535F (void);
+extern void HapticsSample_TriggerParametricHaptics_mC7D7FDC74EEB1803E3BDF8D870464D8EB0F7CDEB (void);
+extern void HapticsSample_GetControllerParametricProperties_m819F30E71E20467E6CA7DEDCB8C3F7BFE9FEC587 (void);
+extern void HapticsSample_Start_mDABA0F829DC25D72FF6DC6102CA2FE52960D36E1 (void);
+extern void HapticsSample_SystemHapticsUpdatePlayButtonText_m74419710916AD336FDF4624E9BC33C372F6E714E (void);
+extern void HapticsSample_SystemHapticsPreviousPattern_mFFA08804DD7FF95B94E82A195BD2BBA96A700BC2 (void);
+extern void HapticsSample_SystemHapticsNextPattern_m478B833EFC306299E6F79E7474334CFC08E726DD (void);
+extern void HapticsSample_SystemHapticsPlaySelectedPattern_m50B85F4EA9CAB989369F83E776FD1D54B855A37E (void);
+extern void HapticsSample__ctor_m4B9EAD04CE478FEFEBEDEFBE83BB16175461C74C (void);
+extern void Readme__ctor_m69C325C4C171DCB0312B646A9034AA91EA8C39C6 (void);
+extern void Section__ctor_m5F732533E4DFC0167D965E5F5DB332E46055399B (void);
+static Il2CppMethodPointer s_methodPointers[13] = 
+{
+	HapticsSample_TriggerSimpleHaptics_m893148328A019FCC0FC203A49F60002F700FA60A,
+	HapticsSample_TriggerAmplitudeEnvelopeHaptics_m2A0E0B79F1383406445D70715CEFC937423C0D0F,
+	HapticsSample_TriggerPCMHaptics_m033A37C065536B8864DB3A7CC8854EA7ADA5535F,
+	HapticsSample_TriggerParametricHaptics_mC7D7FDC74EEB1803E3BDF8D870464D8EB0F7CDEB,
+	HapticsSample_GetControllerParametricProperties_m819F30E71E20467E6CA7DEDCB8C3F7BFE9FEC587,
+	HapticsSample_Start_mDABA0F829DC25D72FF6DC6102CA2FE52960D36E1,
+	HapticsSample_SystemHapticsUpdatePlayButtonText_m74419710916AD336FDF4624E9BC33C372F6E714E,
+	HapticsSample_SystemHapticsPreviousPattern_mFFA08804DD7FF95B94E82A195BD2BBA96A700BC2,
+	HapticsSample_SystemHapticsNextPattern_m478B833EFC306299E6F79E7474334CFC08E726DD,
+	HapticsSample_SystemHapticsPlaySelectedPattern_m50B85F4EA9CAB989369F83E776FD1D54B855A37E,
+	HapticsSample__ctor_m4B9EAD04CE478FEFEBEDEFBE83BB16175461C74C,
+	Readme__ctor_m69C325C4C171DCB0312B646A9034AA91EA8C39C6,
+	Section__ctor_m5F732533E4DFC0167D965E5F5DB332E46055399B,
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
+const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
+{
+	"Assembly-CSharp.dll",
+	13,
+	s_methodPointers,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+};
